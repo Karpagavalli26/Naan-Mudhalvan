@@ -1,0 +1,20 @@
+{
+	"folders": [
+		{
+			"path": "../../../Downloads/programming-files/HTML"
+		},
+		{
+			"path": "../../../OneDrive/bootstrap"
+		},
+		{
+			"path": "../../../../../angular project"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "HTML"
+	},
+	"launch": {
+		"version": "0.2.0",
+		"configurations": []
+	}
+}
